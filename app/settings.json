@@ -1,10 +1,10 @@
 {
     "network_camera": {
-        "camera_ip": "172.20.1.115",
+        "camera_ip": "172.20.20.60",
         "_camera_ip_home": "192.168.1.55",
         "_camera_ip_company": "172.20.1.115",
         "camera_port": 554,
-        "stream_no": 1
+        "rtsp_path": "/trackID=1"
     },
 
     "remote_copy_enabled": true,
@@ -18,23 +18,17 @@
         {
             "name": "ROI1",
             "enable": true,
-            "areas": [
-                [3, 5],
-                [3, 6]
-            ]
+            "areas": [[2, 1], [2, 2]]
         },
         {
             "name": "ROI2",
             "enable": true,
-            "areas": [
-                [2, 1],
-                [2, 2]
-            ]
+            "areas": [[4, 1], [5, 1]]
         },
         {
             "name": "ROI3",
             "enable": false,
-            "areas": []
+            "areas": [[2,3]]
         },
         {
             "name": "ROI4",

@@ -138,7 +138,7 @@ def create_rtsp_url(
     return (
         f"rtsp://{username}:{password}"
         f"@{config['camera_ip']}:{config['camera_port']}"
-        f"/stream{config['stream_no']}"
+        f"{config['rtsp_path']}"
     )
 
 
@@ -180,7 +180,7 @@ def open_camera():
             f"Camera address: "
             f"{config['camera_ip']}:{config['camera_port']}"
         )
-        print(f"RTSP stream: stream{config['stream_no']}")
+        print(f"rtsp_path: {config['rtsp_path']}")
 
         return camera
 
