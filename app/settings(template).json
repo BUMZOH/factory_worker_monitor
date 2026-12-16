@@ -9,7 +9,7 @@
 
     "remote_copy_enabled": true,
 
-    "remote_image_dir": "\\\\192.168.2.1\\共有ファイル\\M-光和共有ファイル\\P_ProductControl\\yolo_detection_data\\shine_factory",
+    "remote_image_dir": "\\\\192.168.2.1\\共有ファイル\\M-光和共有ファイル\\P_ProductControl\\yolo_detection_data\\main_factory",
 
     "grid": {
         "rows": 5,
@@ -19,18 +19,21 @@
     "roi_settings": [
         {
             "name": "ROI1",
+            "descriotion": "目視検査エリア",
             "enable": true,
-            "areas": [[1, 3], [1, 4], [1, 5]]
+            "areas": [[1, 2], [2, 2]]
         },
         {
             "name": "ROI2",
+            "descriotion": "手動測定&計量エリア",
             "enable": true,
-            "areas": [[3, 0], [3, 1], [3, 2], [3, 3], [4, 0], [4, 1], [4, 2]]
+            "areas": [[1, 4], [1, 5]]
         },
         {
             "name": "ROI3",
+            "descriotion": "バフ掛けエリア",
             "enable": false,
-            "areas": []
+            "areas": [[3, 2]]
         },
         {
             "name": "ROI4",
