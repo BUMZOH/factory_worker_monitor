@@ -9,6 +9,8 @@
 
     "remote_copy_enabled": true,
 
+    "remote_image_dir": "\\\\192.168.2.1\\共有ファイル\\M-光和共有ファイル\\P_ProductControl\\yolo_detection_data\\shine_factory",
+
     "grid": {
         "rows": 5,
         "cols": 8
