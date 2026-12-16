@@ -68,11 +68,6 @@ IMAGE_PATH = IMAGE_DIR / "camera_image.png"
 # Report image settings
 IMAGE_UPDATE_INTERVAL = 300
 
-REMOTE_IMAGE_DIR = Path(
-    r"\\192.168.2.1\共有ファイル\M-光和共有ファイル"
-    r"\P_ProductControl\yolo_detection_data\main_factory"
-)
-
 # Video settings
 MOVIE_DIR = BASE_DIR / "movie"
 MOVIE_DIR.mkdir(exist_ok=True)
@@ -286,7 +281,7 @@ def get_factory_date(measured_at: datetime) -> str:
 
 def copy_image_to_remote(image_path: Path) -> None:
     """Copy a report image to the remote directory."""
-    remote_path = REMOTE_IMAGE_DIR / image_path.name
+    remote_path = remote_image_dir / image_path.name
 
     try:
         shutil.copy2(image_path, remote_path)
@@ -475,6 +470,7 @@ logger.info("Application started.")
 settings = load_settings()
 
 remote_copy_enabled = settings["remote_copy_enabled"]
+remote_image_dir = Path(settings["remote_image_dir"])
 
 grid_settings = settings["grid"]
 grid_rows = grid_settings["rows"]
